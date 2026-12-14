@@ -13,6 +13,7 @@
 | [0027-remove-element](https://github.com/Krishna121308/leetcode/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Krishna121308/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Krishna121308/leetcode/tree/master/0088-merge-sorted-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
 | ------- |
@@ -34,4 +35,12 @@
 | ------- |
 | [0058-length-of-last-word](https://github.com/Krishna121308/leetcode/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/Krishna121308/leetcode/tree/master/0344-reverse-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
