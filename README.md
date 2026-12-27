@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Krishna121308/leetcode/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Krishna121308/leetcode/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,10 +31,12 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Krishna121308/leetcode/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/Krishna121308/leetcode/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Krishna121308/leetcode/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/Krishna121308/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Krishna121308/leetcode/tree/master/0344-reverse-string) |
 ## Dynamic Programming
 |  |
