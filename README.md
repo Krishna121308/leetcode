@@ -14,6 +14,7 @@
 | [0054-spiral-matrix](https://github.com/Krishna121308/leetcode/tree/master/0054-spiral-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Krishna121308/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Krishna121308/leetcode/tree/master/0088-merge-sorted-array) |
+| [1572-matrix-diagonal-sum](https://github.com/Krishna121308/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
@@ -49,6 +50,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Krishna121308/leetcode/tree/master/0054-spiral-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/Krishna121308/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
