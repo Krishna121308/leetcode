@@ -15,6 +15,7 @@
 | [0054-spiral-matrix](https://github.com/Krishna121308/leetcode/tree/master/0054-spiral-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Krishna121308/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Krishna121308/leetcode/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Krishna121308/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Krishna121308/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/Krishna121308/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -49,6 +50,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Krishna121308/leetcode/tree/master/0042-trapping-rain-water) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Krishna121308/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Krishna121308/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Matrix
 |  |
